@@ -1,0 +1,18 @@
+# The Unity MCP panel.
+#
+# `singleton: true` lets the panel save its own configuration: with one entry
+# under this name, the plugin can find its own Loader row and write through
+# `ctx.configEditor`, which persists to the profile's cordis.patch.yml (as an
+# override of this row) instead of editing this file.
+- insert:
+    - id: unity-mcp-panel
+      name: '@local/dsh-unity-mcp-panel'
+      singleton: true
+      config:
+        servers:
+          unity:
+            enabled: true
+            url: http://127.0.0.1:8080/mcp
+            serverName: unityMCP
+            startupTimeoutMs: 30000
+            toolCallTimeoutMs: 120000

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Unity MCP 面板",
+    "description": "连接 Unity 编辑器中的 MCP for Unity 服务器，并从侧边栏底部“Unity MCP”按钮打开的面板里配置它。面板显示实时连接状态与工具数量，可修改端点与服务器名称、测试连接、重启连接，并在 Unity 重启后一键重连。停用该插件会同时移除 mcp__unityMCP__* 工具。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

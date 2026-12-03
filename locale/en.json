@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Unity MCP panel",
+    "description": "Connects to the MCP for Unity server in the Unity Editor and configures it from a panel opened by the Unity MCP button beside Settings. Shows the live connection state and tool count, edits the endpoint and server name, tests the connection, and restarts it when the Editor restarts.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}
